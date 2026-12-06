@@ -1,26 +1,45 @@
 # Medical Inventory Tracker
 
-A simple browser-based application for managing medical supplies.
+## Project Overview
+The Medical Inventory Tracker is a web-based application designed to manage medical supplies efficiently. It helps users maintain inventory records, monitor available quantities and identify items that require restocking.
+
+## Objectives
+- Simplify medical inventory management.
+- Track medical item quantities.
+- Identify low-stock items.
+- Provide an easy-to-use inventory dashboard.
 
 ## Features
-- Add medical inventory items with category, quantity, minimum stock, and expiry date.
-- View all items in an inventory table.
-- Search by item name or category.
-- See dashboard totals for number of items, total quantity, and low-stock items.
-- Delete inventory items.
-- Save inventory data in the browser using localStorage.
+- Add medical items with name, category, quantity and expiry date.
+- View total number of items.
+- Calculate total inventory quantity.
+- Identify low-stock items.
+- Search inventory by item name or category.
+- Delete inventory records.
+- Store data using browser Local Storage.
 
-## Files
-- `index.html` – page structure and input form.
-- `style.css` – page styling and responsive layout.
-- `app.js` – inventory operations and browser storage.
+## Technologies Used
+- HTML – Structure of the application.
+- CSS – Styling and user interface.
+- JavaScript – Application functionality and inventory operations.
+- Local Storage – Browser-based data storage.
 
-## How to run
-1. Download or clone this repository.
-2. Keep `index.html`, `style.css`, and `app.js` in the same folder.
-3. Open `index.html` in a modern web browser.
+## Project Files
+- `index.html` – Main webpage.
+- `style.css` – Styling and layout.
+- `app.js` – Application logic.
 
-No backend server or external API is required for this version.
+## How to Run
+1. Download or clone the repository.
+2. Keep all three source files in the same folder.
+3. Open `index.html` in a web browser.
+4. Start managing medical inventory.
 
-## Important note
-Data is saved only in the browser and device where the application is used. Clearing browser data may remove the saved inventory. This project is a learning/demo tool and is not a validated medical or pharmacy management system.
+## API Integration
+No external APIs are used in this project.
+
+## Storage
+Inventory records are stored locally in the browser using Local Storage.
+
+## Note
+This project is developed for Software Engineering Project-Based Learning (PBL) purposes.
