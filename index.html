@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Medical Inventory Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>✚ Medical Inventory Tracker</h1>
+    <p>Manage your medical supplies</p>
+</header>
+
+<div class="container">
+
+    <h2>Inventory Dashboard</h2>
+
+    <div class="dashboard">
+        <div class="card">
+            <h3>Total Items</h3>
+            <h2 id="total">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Total Quantity</h3>
+            <h2 id="quantity">0</h2>
+        </div>
+
+        <div class="card">
+            <h3>Low Stock</h3>
+            <h2 id="low">0</h2>
+        </div>
+    </div>
+
+    <h2>Add Medical Item</h2>
+
+    <input id="name" placeholder="Item Name">
+    <input id="category" placeholder="Category">
+    <input id="qty" type="number" placeholder="Quantity">
+    <input id="min" type="number" placeholder="Minimum Stock">
+    <input id="expiry" type="date">
+
+    <button onclick="addItem()">Add Item</button>
+
+    <h2>Inventory List</h2>
+
+    <input id="search" placeholder="Search items..."
+           oninput="displayItems()">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Quantity</th>
+                <th>Minimum</th>
+                <th>Expiry</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="list"></tbody>
+    </table>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
